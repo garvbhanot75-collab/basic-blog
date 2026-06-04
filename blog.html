@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Blog Blog</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Basic Blog</h1>
+
+    <div class="user-area">
+        <span id="username"></span>
+        <button onclick="logout()">Logout</button>
+    </div>
+</header>
+
+<main>
+
+    <h2>Welcome to Basic Blog</h2>
+
+    <p>Share your thoughts, ideas and stories.</p>
+
+    <h2>Create New Post</h2>
+
+    <input
+        type="text"
+        id="title"
+        placeholder="Enter Blog Title">
+
+    <br><br>
+
+    <div class="toolbar">
+
+        <button onclick="makeBold()"><b>B</b></button>
+
+        <button onclick="makeItalic()"><i>I</i></button>
+
+        <button onclick="makeUnderline()"><u>U</u></button>
+
+        <button onclick="makeH1()">H1</button>
+
+        <button onclick="makeH2()">H2</button>
+
+       
+
+    </div>
+
+    <br>
+
+    <div
+id="content"
+contenteditable="true"
+style="height:250px;border:1px solid black;padding:10px;">
+</div>
+
+
+
+    <br>
+
+    <button onclick="publishPost()">
+        Publish Post
+    </button>
+
+    <h3>
+        Total Blogs Posted:
+        <span id="count">0</span>
+    </h3>
+
+    <hr>
+
+
+
+    <h2>Published Blogs</h2>
+
+        <input
+type="text"
+id="searchInput"
+placeholder="Search Blogs..."
+onkeyup="searchBlogs()">
+
+
+
+    <div id="blogContainer"></div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>

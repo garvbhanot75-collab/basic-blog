@@ -1,0 +1,40 @@
+body{
+    font-family: Arial, sans-serif;
+    background: #f4f8fc;
+    margin: 0;
+    padding: 20px;
+}
+
+.container{
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align: center;
+    color: #0077cc;
+}
+
+h2{
+    color: #0077cc;
+}
+
+p{
+    line-height: 1.6;
+}
+
+.home-btn{
+    display: block;
+    width: fit-content;
+    margin: 30px auto;
+    padding: 12px 24px;
+    background: #0077cc;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+}
+
